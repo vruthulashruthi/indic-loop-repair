@@ -1,0 +1,54 @@
+[
+ {
+  "probe": "hidden layer 14",
+  "auroc_tune": 0.9592543081597906,
+  "auroc_test": 0.9356689826726787,
+  "caught_before_rule%": 100.0,
+  "caught_before_first_repeat%": 33.333333333333336,
+  "median_tokens_earlier": 48.0,
+  "false_alarm%": 3.138252756573367,
+  "auroc_hi": NaN,
+  "auroc_bn": 0.9683519785783098,
+  "auroc_ta": 0.9154322298830885,
+  "auroc_te": 0.9379609304886817
+ },
+ {
+  "probe": "hidden layer 21",
+  "auroc_tune": 0.9465021304978437,
+  "auroc_test": 0.9168129709661463,
+  "caught_before_rule%": 100.0,
+  "caught_before_first_repeat%": 23.80952380952381,
+  "median_tokens_earlier": 35.0,
+  "false_alarm%": 2.7141645462256148,
+  "auroc_hi": NaN,
+  "auroc_bn": 0.9398280952399831,
+  "auroc_ta": 0.8953319879234294,
+  "auroc_te": 0.924996067609376
+ },
+ {
+  "probe": "hidden layer 27",
+  "auroc_tune": 0.9426337270941302,
+  "auroc_test": 0.8907275572345342,
+  "caught_before_rule%": 95.23809523809524,
+  "caught_before_first_repeat%": 23.80952380952381,
+  "median_tokens_earlier": 33.0,
+  "false_alarm%": 3.816793893129771,
+  "auroc_hi": NaN,
+  "auroc_bn": 0.9498353898510892,
+  "auroc_ta": 0.8685682626011734,
+  "auroc_te": 0.8837593444986183
+ },
+ {
+  "probe": "simple signals",
+  "auroc_tune": 0.8666176192577338,
+  "auroc_test": 0.8597178864720328,
+  "caught_before_rule%": 42.857142857142854,
+  "caught_before_first_repeat%": 19.047619047619047,
+  "median_tokens_earlier": 31.0,
+  "false_alarm%": 6.446140797285835,
+  "auroc_hi": NaN,
+  "auroc_bn": 0.8844785344174817,
+  "auroc_ta": 0.8040070018414629,
+  "auroc_te": 0.8685577823253633
+ }
+]

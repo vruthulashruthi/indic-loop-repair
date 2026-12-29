@@ -1,0 +1,908 @@
+[
+ {
+  "item": 1,
+  "option": "A",
+  "score": 2,
+  "note": "capital right; wrong island, garbled population"
+ },
+ {
+  "item": 1,
+  "option": "B",
+  "score": 2,
+  "note": "capital right; rest garbled nonsense"
+ },
+ {
+  "item": 1,
+  "option": "C",
+  "score": 2,
+  "note": "repeated phrase several times; population correct"
+ },
+ {
+  "item": 2,
+  "option": "A",
+  "score": 2,
+  "note": "20 percent kept; Amazon mistranslated, garbled"
+ },
+ {
+  "item": 2,
+  "option": "B",
+  "score": 1,
+  "note": "runaway repetition of river words"
+ },
+ {
+  "item": 2,
+  "option": "C",
+  "score": 1,
+  "note": "garbled repetitive, Amazon missing"
+ },
+ {
+  "item": 3,
+  "option": "A",
+  "score": 1,
+  "note": "nonsense; ocean rendered as oxygen"
+ },
+ {
+  "item": 3,
+  "option": "B",
+  "score": 1,
+  "note": "nonsense, meaning lost"
+ },
+ {
+  "item": 3,
+  "option": "C",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 4,
+  "option": "A",
+  "score": 3,
+  "note": "meaning mostly there; culture wrong, stray script"
+ },
+ {
+  "item": 4,
+  "option": "B",
+  "score": 4,
+  "note": "accurate, minor wording issues"
+ },
+ {
+  "item": 5,
+  "option": "A",
+  "score": 2,
+  "note": "mixed English words, garbled names"
+ },
+ {
+  "item": 5,
+  "option": "B",
+  "score": 2,
+  "note": "garbled, loses extension meaning"
+ },
+ {
+  "item": 6,
+  "option": "A",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 6,
+  "option": "B",
+  "score": 2,
+  "note": "partial meaning, garbled"
+ },
+ {
+  "item": 6,
+  "option": "C",
+  "score": 2,
+  "note": "partial meaning, misses pests point"
+ },
+ {
+  "item": 7,
+  "option": "A",
+  "score": 1,
+  "note": "nonsense, wrong meaning"
+ },
+ {
+  "item": 7,
+  "option": "B",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 7,
+  "option": "C",
+  "score": 2,
+  "note": "partial; Giza construction mentioned, wrong claims"
+ },
+ {
+  "item": 8,
+  "option": "A",
+  "score": 2,
+  "note": "says one place only; rest ok"
+ },
+ {
+  "item": 8,
+  "option": "B",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 8,
+  "option": "C",
+  "score": 3,
+  "note": "main meaning present, odd lexical errors"
+ },
+ {
+  "item": 9,
+  "option": "A",
+  "score": 1,
+  "note": "runaway repetition, garbled metals"
+ },
+ {
+  "item": 9,
+  "option": "B",
+  "score": 2,
+  "note": "partial, wrong elements, garbled"
+ },
+ {
+  "item": 9,
+  "option": "C",
+  "score": 2,
+  "note": "garbled metals, partial meaning"
+ },
+ {
+  "item": 10,
+  "option": "A",
+  "score": 2,
+  "note": "garbled vocabulary, partial meaning"
+ },
+ {
+  "item": 10,
+  "option": "B",
+  "score": 2,
+  "note": "says old alternative; partial outdoors meaning"
+ },
+ {
+  "item": 11,
+  "option": "A",
+  "score": 1,
+  "note": "incoherent"
+ },
+ {
+  "item": 11,
+  "option": "B",
+  "score": 2,
+  "note": "partial, garbled thirds idea"
+ },
+ {
+  "item": 11,
+  "option": "C",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 12,
+  "option": "A",
+  "score": 2,
+  "note": "mixed script, garbled, partial meaning"
+ },
+ {
+  "item": 12,
+  "option": "B",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 12,
+  "option": "C",
+  "score": 2,
+  "note": "polar night present, winter lost, mixed script"
+ },
+ {
+  "item": 13,
+  "option": "A",
+  "score": 2,
+  "note": "garbled, partial meaning"
+ },
+ {
+  "item": 13,
+  "option": "B",
+  "score": 1,
+  "note": "meaning largely lost"
+ },
+ {
+  "item": 14,
+  "option": "A",
+  "score": 2,
+  "note": "partial ideas, many errors"
+ },
+ {
+  "item": 14,
+  "option": "B",
+  "score": 2,
+  "note": "partial ideas, garbled"
+ },
+ {
+  "item": 15,
+  "option": "A",
+  "score": 2,
+  "note": "wrong month, garbled verification"
+ },
+ {
+  "item": 15,
+  "option": "B",
+  "score": 2,
+  "note": "wrong month and day, some repetition"
+ },
+ {
+  "item": 15,
+  "option": "C",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 16,
+  "option": "A",
+  "score": 1,
+  "note": "Japanese text, meaning wrong"
+ },
+ {
+  "item": 16,
+  "option": "B",
+  "score": 1,
+  "note": "Japanese text, meaning wrong"
+ },
+ {
+  "item": 17,
+  "option": "A",
+  "score": 1,
+  "note": "meta-text, Hebrew becomes Hindustani"
+ },
+ {
+  "item": 17,
+  "option": "B",
+  "score": 1,
+  "note": "meta-text junk, wrong meaning"
+ },
+ {
+  "item": 17,
+  "option": "C",
+  "score": 1,
+  "note": "runaway repetition of labels"
+ },
+ {
+  "item": 18,
+  "option": "A",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 18,
+  "option": "B",
+  "score": 2,
+  "note": "partial; 168 kept, garbled"
+ },
+ {
+  "item": 18,
+  "option": "C",
+  "score": 2,
+  "note": "partial, garbled vocabulary"
+ },
+ {
+  "item": 19,
+  "option": "A",
+  "score": 1,
+  "note": "wrong meaning; Javanese becomes wheat"
+ },
+ {
+  "item": 19,
+  "option": "B",
+  "score": 1,
+  "note": "nonsense"
+ },
+ {
+  "item": 19,
+  "option": "C",
+  "score": 1,
+  "note": "nonsense with repetition"
+ },
+ {
+  "item": 20,
+  "option": "A",
+  "score": 1,
+  "note": "repetitive nonsense"
+ },
+ {
+  "item": 20,
+  "option": "B",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 20,
+  "option": "C",
+  "score": 2,
+  "note": "partial meaning, garbled"
+ },
+ {
+  "item": 21,
+  "option": "A",
+  "score": 2,
+  "note": "wrong hospital, wrong timing"
+ },
+ {
+  "item": 21,
+  "option": "B",
+  "score": 2,
+  "note": "garbled names, partial meaning"
+ },
+ {
+  "item": 22,
+  "option": "A",
+  "score": 2,
+  "note": "name right, claim garbled"
+ },
+ {
+  "item": 22,
+  "option": "B",
+  "score": 1,
+  "note": "wrong name and meaning"
+ },
+ {
+  "item": 23,
+  "option": "A",
+  "score": 3,
+  "note": "main idea present, departments wrong"
+ },
+ {
+  "item": 23,
+  "option": "B",
+  "score": 1,
+  "note": "wrong meaning"
+ },
+ {
+  "item": 24,
+  "option": "A",
+  "score": 2,
+  "note": "garbled, iron/wheels lost"
+ },
+ {
+  "item": 24,
+  "option": "B",
+  "score": 1,
+  "note": "plastic, wrong meaning"
+ },
+ {
+  "item": 24,
+  "option": "C",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 25,
+  "option": "A",
+  "score": 2,
+  "note": "wrong rankings, garbled names"
+ },
+ {
+  "item": 25,
+  "option": "B",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 25,
+  "option": "C",
+  "score": 3,
+  "note": "rankings correct, garbled terms"
+ },
+ {
+  "item": 26,
+  "option": "A",
+  "score": 1,
+  "note": "incoherent, wrong facts"
+ },
+ {
+  "item": 26,
+  "option": "B",
+  "score": 2,
+  "note": "some facts, mostly garbled"
+ },
+ {
+  "item": 26,
+  "option": "C",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 27,
+  "option": "A",
+  "score": 2,
+  "note": "partial, statement garbled"
+ },
+ {
+  "item": 27,
+  "option": "B",
+  "score": 2,
+  "note": "wrong age, garbled statement"
+ },
+ {
+  "item": 28,
+  "option": "A",
+  "score": 3,
+  "note": "main meaning present, distance reason garbled"
+ },
+ {
+  "item": 28,
+  "option": "B",
+  "score": 2,
+  "note": "partial, garbled first sentence"
+ },
+ {
+  "item": 28,
+  "option": "C",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 29,
+  "option": "A",
+  "score": 1,
+  "note": "revolution becomes museum"
+ },
+ {
+  "item": 29,
+  "option": "B",
+  "score": 1,
+  "note": "nonsense"
+ },
+ {
+  "item": 29,
+  "option": "C",
+  "score": 1,
+  "note": "repetition and wrong meaning"
+ },
+ {
+  "item": 30,
+  "option": "A",
+  "score": 2,
+  "note": "partial collaboration idea, garbled"
+ },
+ {
+  "item": 30,
+  "option": "B",
+  "score": 1,
+  "note": "repetitive, wrong meaning"
+ },
+ {
+  "item": 30,
+  "option": "C",
+  "score": 1,
+  "note": "nonsense content"
+ },
+ {
+  "item": 31,
+  "option": "A",
+  "score": 2,
+  "note": "partial, garbled"
+ },
+ {
+  "item": 31,
+  "option": "B",
+  "score": 1,
+  "note": "meaning inverted"
+ },
+ {
+  "item": 32,
+  "option": "A",
+  "score": 1,
+  "note": "nonsense"
+ },
+ {
+  "item": 32,
+  "option": "B",
+  "score": 1,
+  "note": "nonsense, repetitive"
+ },
+ {
+  "item": 32,
+  "option": "C",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 33,
+  "option": "A",
+  "score": 1,
+  "note": "runaway name repetition"
+ },
+ {
+  "item": 33,
+  "option": "B",
+  "score": 2,
+  "note": "partial, garbled"
+ },
+ {
+  "item": 33,
+  "option": "C",
+  "score": 2,
+  "note": "partial, garbled"
+ },
+ {
+  "item": 34,
+  "option": "A",
+  "score": 1,
+  "note": "repetitive, wrong meaning"
+ },
+ {
+  "item": 34,
+  "option": "B",
+  "score": 3,
+  "note": "Formosa beautiful island kept, errors"
+ },
+ {
+  "item": 34,
+  "option": "C",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 35,
+  "option": "A",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 35,
+  "option": "B",
+  "score": 1,
+  "note": "nonsense"
+ },
+ {
+  "item": 35,
+  "option": "C",
+  "score": 2,
+  "note": "partial, garbled animals"
+ },
+ {
+  "item": 36,
+  "option": "A",
+  "score": 1,
+  "note": "garbled, wrong ranks, mixed scripts"
+ },
+ {
+  "item": 36,
+  "option": "B",
+  "score": 1,
+  "note": "nonsense"
+ },
+ {
+  "item": 37,
+  "option": "A",
+  "score": 1,
+  "note": "no fire, Japanese text"
+ },
+ {
+  "item": 37,
+  "option": "B",
+  "score": 1,
+  "note": "nonsense"
+ },
+ {
+  "item": 37,
+  "option": "C",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 38,
+  "option": "A",
+  "score": 2,
+  "note": "attack idea partly present, garbled"
+ },
+ {
+  "item": 38,
+  "option": "B",
+  "score": 1,
+  "note": "wrong meaning"
+ },
+ {
+  "item": 38,
+  "option": "C",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 39,
+  "option": "A",
+  "score": 1,
+  "note": "wrong language, Marathi"
+ },
+ {
+  "item": 39,
+  "option": "B",
+  "score": 1,
+  "note": "wrong language, Marathi"
+ },
+ {
+  "item": 39,
+  "option": "C",
+  "score": 1,
+  "note": "Marathi with repetition"
+ },
+ {
+  "item": 40,
+  "option": "A",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 40,
+  "option": "B",
+  "score": 1,
+  "note": "garbled, wrong terms"
+ },
+ {
+  "item": 40,
+  "option": "C",
+  "score": 2,
+  "note": "Rossby number mentioned, garbled"
+ },
+ {
+  "item": 41,
+  "option": "A",
+  "score": 2,
+  "note": "garbled region and crusades"
+ },
+ {
+  "item": 41,
+  "option": "B",
+  "score": 2,
+  "note": "partial, buttons lost"
+ },
+ {
+  "item": 42,
+  "option": "A",
+  "score": 1,
+  "note": "hospital repetition, wrong meaning"
+ },
+ {
+  "item": 42,
+  "option": "B",
+  "score": 2,
+  "note": "percentages right, republic lost"
+ },
+ {
+  "item": 42,
+  "option": "C",
+  "score": 1,
+  "note": "wrong meaning"
+ },
+ {
+  "item": 43,
+  "option": "A",
+  "score": 2,
+  "note": "garbled, partial"
+ },
+ {
+  "item": 43,
+  "option": "B",
+  "score": 1,
+  "note": "meaning lost"
+ },
+ {
+  "item": 44,
+  "option": "A",
+  "score": 2,
+  "note": "views rendered victories; partial"
+ },
+ {
+  "item": 44,
+  "option": "B",
+  "score": 1,
+  "note": "meaning lost"
+ },
+ {
+  "item": 45,
+  "option": "A",
+  "score": 2,
+  "note": "partial, garbled"
+ },
+ {
+  "item": 45,
+  "option": "B",
+  "score": 2,
+  "note": "partial, garbled terms"
+ },
+ {
+  "item": 46,
+  "option": "A",
+  "score": 1,
+  "note": "nonsense"
+ },
+ {
+  "item": 46,
+  "option": "B",
+  "score": 1,
+  "note": "nonsense"
+ },
+ {
+  "item": 47,
+  "option": "A",
+  "score": 1,
+  "note": "nonsense, mixed Gujarati"
+ },
+ {
+  "item": 47,
+  "option": "B",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 47,
+  "option": "C",
+  "score": 2,
+  "note": "partial; lava/streets garbled"
+ },
+ {
+  "item": 48,
+  "option": "A",
+  "score": 3,
+  "note": "Norway rendered Nairobi, rest ok"
+ },
+ {
+  "item": 48,
+  "option": "B",
+  "score": 2,
+  "note": "wrong country and figure"
+ },
+ {
+  "item": 49,
+  "option": "A",
+  "score": 3,
+  "note": "main meaning, wording errors"
+ },
+ {
+  "item": 49,
+  "option": "B",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 49,
+  "option": "C",
+  "score": 3,
+  "note": "main meaning, wrong noun"
+ },
+ {
+  "item": 50,
+  "option": "A",
+  "score": 2,
+  "note": "garbled, local wrong"
+ },
+ {
+  "item": 50,
+  "option": "B",
+  "score": 3,
+  "note": "negative instead of local, else ok"
+ },
+ {
+  "item": 51,
+  "option": "A",
+  "score": 2,
+  "note": "garbled, partial"
+ },
+ {
+  "item": 51,
+  "option": "B",
+  "score": 2,
+  "note": "garbled, partial"
+ },
+ {
+  "item": 52,
+  "option": "A",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 52,
+  "option": "B",
+  "score": 1,
+  "note": "nonsense"
+ },
+ {
+  "item": 52,
+  "option": "C",
+  "score": 1,
+  "note": "nonsense"
+ },
+ {
+  "item": 53,
+  "option": "A",
+  "score": 3,
+  "note": "main meaning, technical errors"
+ },
+ {
+  "item": 53,
+  "option": "B",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 53,
+  "option": "C",
+  "score": 2,
+  "note": "partial, garbled details"
+ },
+ {
+  "item": 54,
+  "option": "A",
+  "score": 1,
+  "note": "nonsense"
+ },
+ {
+  "item": 54,
+  "option": "B",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 54,
+  "option": "C",
+  "score": 3,
+  "note": "main meaning, plant name garbled"
+ },
+ {
+  "item": 55,
+  "option": "A",
+  "score": 2,
+  "note": "wrong term, partial"
+ },
+ {
+  "item": 55,
+  "option": "B",
+  "score": 1,
+  "note": "repetitive nonsense"
+ },
+ {
+  "item": 55,
+  "option": "C",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 56,
+  "option": "A",
+  "score": 2,
+  "note": "Samoa lost, garbled"
+ },
+ {
+  "item": 56,
+  "option": "B",
+  "score": 2,
+  "note": "garbled Samoa, partial"
+ },
+ {
+  "item": 56,
+  "option": "C",
+  "score": 1,
+  "note": "runaway repetition"
+ },
+ {
+  "item": 57,
+  "option": "A",
+  "score": 1,
+  "note": "repetitive, nonsense"
+ },
+ {
+  "item": 57,
+  "option": "B",
+  "score": 2,
+  "note": "partial, garbled"
+ },
+ {
+  "item": 57,
+  "option": "C",
+  "score": 1,
+  "note": "runaway repetition"
+ }
+]
