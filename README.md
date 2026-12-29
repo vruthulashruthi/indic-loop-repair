@@ -32,7 +32,6 @@ You need a GPU to decode (we used one NVIDIA T4 on Kaggle or Colab). Llama-3.2 i
 | DRY on the 3B models | `python adaptive.py --model <model> --bs 32 --final --systems dry:2 --out results_dry3b` |
 | Tables (CPU) | `python final_eval.py`, `python final_eval.py 3B`, `python final_eval2.py`, `python dry3b_eval.py` |
 | Figures | `python make_figure.py`, `python make_examples.py` |
-| LLM-as-judge (unblinding and tests) | `python score_judge.py` and `python score_judge.py hi` |
 | Native-speaker Tamil ratings (unblinding and tests) | `python score_human.py` |
 
 All decoding scripts cache every output as JSON and skip work that is already done, so an interrupted run can simply be restarted.
@@ -46,6 +45,6 @@ All decoding scripts cache every output as JSON and skip work that is already do
 | `results_kaggle/` | Measured restart, DRY and *n*-gram outputs (Qwen2.5-1.5B); all systems for Llama-3.2-3B |
 | `results_dry3b/` | DRY outputs for Qwen2.5-3B and Llama-3.2-3B |
 | `results_final/*.csv` | The numbers behind every table in the paper |
-| `human_eval/` | Items, blind keys and scores of the LLM-as-judge study and of the native-speaker Tamil study |
+| `human_eval/` | Rating sheet, blind key and scores of the native-speaker Tamil evaluation |
 
 Each output file holds `hyps` (the translations), `cost` (generated tokens per sentence, discarded ones included) and `trig` (the positions where a repair was triggered).
