@@ -1,0 +1,70 @@
+{
+ "loop": {
+  "n": 20,
+  "means": {
+   "greedy": 1.0,
+   "restart": 2.05,
+   "rollback": 1.65
+  },
+  "tests": {
+   "restart_vs_greedy": {
+    "better": 15,
+    "worse": 0,
+    "ties": 5,
+    "p": 0.00020406751545837032
+   },
+   "rollback_vs_greedy": {
+    "better": 11,
+    "worse": 0,
+    "ties": 9,
+    "p": 0.0008831683242050062
+   },
+   "restart_vs_rollback": {
+    "better": 8,
+    "worse": 2,
+    "ties": 10,
+    "p": 0.022789577393962826
+   },
+   "rollback_vs_restart": {
+    "better": 2,
+    "worse": 8,
+    "ties": 10,
+    "p": 0.9772104226060372
+   }
+  }
+ },
+ "no_loop": {
+  "n": 10,
+  "means": {
+   "greedy": 2.9,
+   "penalty_all": 2.8,
+   "dry": 2.6
+  },
+  "tests": {
+   "penalty_all_vs_greedy": {
+    "better": 3,
+    "worse": 3,
+    "ties": 4,
+    "p": 0.5
+   },
+   "dry_vs_greedy": {
+    "better": 0,
+    "worse": 3,
+    "ties": 7,
+    "p": 0.125
+   },
+   "penalty_all_vs_dry": {
+    "better": 3,
+    "worse": 2,
+    "ties": 5,
+    "p": 0.375
+   },
+   "dry_vs_penalty_all": {
+    "better": 2,
+    "worse": 3,
+    "ties": 5,
+    "p": 0.84375
+   }
+  }
+ }
+}
